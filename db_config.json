@@ -1,0 +1,9 @@
+{
+    "bastion_db": {
+        "host": "localhost",
+        "port": "5434",
+        "database": "replication_db",
+        "user": "replicator_user",
+        "password": "astalaVista01#"
+    }
+}

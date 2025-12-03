@@ -1,0 +1,290 @@
+import psycopg2
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives import hashes
+from cryptography.hazmat.backends import default_backend
+from cryptography.fernet import Fernet
+import base64
+import sys
+
+
+def generar_clave(password: str) -> bytes:
+    """Genera una clave segura derivada de la contraseña proporcionada."""
+    kdf = PBKDF2HMAC(
+        algorithm=hashes.SHA256(),
+        length=32,
+        salt=b"",  # No usamos salt
+        iterations=2000000,  # Aumentamos iteraciones para mayor seguridad
+        backend=default_backend()
+    )
+    return base64.urlsafe_b64encode(kdf.derive(password.encode()))
+
+def encriptar(mensaje: str, password: str) -> str:
+    """Encripta un mensaje con una clave derivada de la contraseña."""
+    clave = generar_clave(password)
+    fernet = Fernet(clave)
+    print("ppp",fernet.encrypt(mensaje.encode()))
+    return fernet.encrypt(mensaje.encode())
+
+def desencriptar(mensaje_encriptado: bytes, password: str) -> str:
+    """Desencripta un mensaje con la clave derivada de la contraseña."""
+    clave = generar_clave(password)
+    fernet = Fernet(clave)
+    return fernet.decrypt(mensaje_encriptado).decode()
+
+    
+
+DB_NAME = "replication_db"
+DB_USER = "replicator_user"
+DB_PASSWORD = "astalaVista01#"
+DB_PORT = "5434"
+
+def encrypt_password(password: str) -> str:
+    """Encripta la contraseña usando Fernet y devuelve el resultado como base64."""
+    fernet = Fernet(ENCRYPTION_KEY)
+    encrypted = fernet.encrypt(password.encode())
+    return base64.urlsafe_b64encode(encrypted).decode('utf-8')
+
+def decrypt_password(encrypted_password: str) -> str:
+    """Desencripta la contraseña usando Fernet, esperando que el valor esté en formato base64."""
+    fernet = Fernet(ENCRYPTION_KEY)
+    try:
+        # Añadir padding a la cadena base64 para asegurarse de que es válida
+        encrypted_password = encrypted_password + '=' * (4 - len(encrypted_password) % 4)
+        encrypted_bytes = base64.urlsafe_b64decode(encrypted_password)
+        return fernet.decrypt(encrypted_bytes).decode('utf-8')
+    except Exception as e:
+        print(f"❌ Error al desencriptar la contraseña: {e}")
+        return None
+
+def create_db_config_table():
+    """Crea la tabla db_config si no existe y genera la clave de encriptación."""
+    try:
+        conn = psycopg2.connect(port=DB_PORT, dbname="postgres")
+        conn.autocommit = True
+        cur = conn.cursor()
+
+        cur.execute("""
+            CREATE TABLE IF NOT EXISTS db_config (
+                id SERIAL PRIMARY KEY,
+                host TEXT NOT NULL,
+                port INT NOT NULL,
+                database TEXT NOT NULL,
+                db_schema TEXT NOT NULL,
+                db_user TEXT NOT NULL,
+                password TEXT NOT NULL,
+                UNIQUE(host, database)
+            );
+        """)
+
+                                                                   
+        cur.execute("SELECT password FROM db_config WHERE id = 1;")
+        result = cur.fetchone()
+
+        if result is None:
+            encryption_key = Fernet.generate_key()
+            encrypted_key = base64.urlsafe_b64encode(encryption_key).decode('utf-8')
+            
+            ppp = encriptar(encrypted_key,password)
+            print('ppp', type(ppp))
+
+            
+            cur.execute("""
+                INSERT INTO db_config (id, host, port, database, db_schema, db_user, password)
+                VALUES (1, '_gbo_', 1, '_gbo_', '_gbo_', 'gbo', %s)
+                ON CONFLICT (id) DO NOTHING;
+            """, (encriptar(encrypted_key,password).decode(),))
+
+            print("✅ Clave de encriptación generada y guardada en db_config.")
+        else:
+            print(result[0])
+            print(desencriptar(result[0],password))
+            encryption_key = base64.urlsafe_b64decode(desencriptar(result[0],password)())
+            print('eee',encryption_key)
+        global ENCRYPTION_KEY
+        ENCRYPTION_KEY = encryption_key
+
+    except Exception as e:
+        print(f"❌ Error al crear/verificar la tabla 'db_config': {e}")                                     
+
+    finally:
+        cur.close()
+        conn.close()
+
+def get_db_config():
+    """Obtiene la configuración y permite actualizarla o agregar nuevas."""
+    try:
+        conn = psycopg2.connect(port=DB_PORT)
+        conn.autocommit = True
+        cur = conn.cursor()
+
+        while True:
+            cur.execute("SELECT host, port, database, db_schema  FROM db_config where id <> 1;")
+            rows = cur.fetchall()
+
+            if rows:
+                print("\n🔹 Hosts y bases de datos ya registrados:")
+                for row in rows:
+                    print(f"   - Host: {row[0]}, Puerto: {row[1]}, Base de datos: {row[2]}, Schema: {row[3]}")
+            else:
+                print("No hay configuraciones previas.")
+
+            action = input("\n¿Deseas actualizar, agregar una nueva configuración o continuar? (u = actualizar, a = agregar, c = continuar, s = salir): ").strip().lower()
+            
+            if action == "u":
+                host = input("Ingresa el host a actualizar: ").strip()
+                database = input("Ingresa la base de datos a actualizar: ").strip()
+
+                cur.execute("SELECT port, db_user, password, db_schema FROM db_config WHERE host = %s AND database = %s", (host, database))
+                result = cur.fetchone()
+
+                if result:
+                    port, db_user, encrypted_password, db_schema  = result
+                    print('result ',result)
+                    password = decrypt_password(encrypted_password)
+
+                    #print(f"\nConfiguración actual:\n  - Puerto: {port}\n  - Usuario: {db_user}\n  - Contraseña: {password}")
+                    print(f"\nConfiguración actual:\n  - Puerto: {port}\n  - Usuario: {db_user}\n  - Schema: {db_schema}  - Contraseña: {password}")
+
+                    new_port = input(f"Nuevo puerto ({port}): ").strip() or port
+                    new_db_user = input(f"Nuevo usuario ({db_user}): ").strip() or db_user
+                    new_db_schema = input(f"Nuevo schema ({db_schema}): ").strip() or db_schema
+                    new_password = input("Nueva contraseña (dejar en blanco para mantener actual): ").strip() or password
+
+                    save_db_config({
+                        "host": host,
+                        "port": new_port,
+                        "database": database,
+                        "db_schema": new_db_schema,
+                        "db_user": new_db_user,
+                        "password": new_password,
+                    })
+                else:
+                    print("❌ No se encontró ninguna configuración con ese host y base de datos.")
+
+            elif action == "a":
+                host = input("Ingresa el nuevo host: ").strip()
+                port = input("Ingresa el puerto: ").strip()
+                database = input("Ingresa el nombre de la base de datos: ").strip()
+                db_schema = input("Ingresa el nombre del schema: ").strip()
+                db_user = input("Ingresa el usuario: ").strip()
+                password = input("Ingresa la contraseña: ").strip()
+
+                save_db_config({
+                    "host": host,
+                    "port": port,
+                    "database": database,
+                    "db_schema": db_schema,
+                    "db_user": db_user,
+                    "password": password
+                })
+
+            elif action == "c":
+                print("✅ Continuando con la configuración...")
+                break
+            elif action == "s":
+                print("✅ Saliendo...")
+                sys.exit()
+            else:
+                print("❌ Opción no válida. Intenta nuevamente.")
+
+    except Exception as e:
+        print(f"❌ Error al obtener configuración: {e}")
+    
+    finally:
+        cur.close()
+        conn.close()
+
+def save_db_config(config):
+    """Guarda la configuración en la base de datos local."""
+    try:
+        conn = psycopg2.connect(port=DB_PORT)
+        cur = conn.cursor()
+        
+        encrypted_password = encrypt_password(config["password"])
+
+        cur.execute("""
+            INSERT INTO db_config (host, port, database, db_schema, db_user, password)
+            VALUES (%s, %s, %s, %s, %s, %s)
+            ON CONFLICT (host, database) DO UPDATE 
+            SET port = EXCLUDED.port, db_user = EXCLUDED.db_user, password = EXCLUDED.password, db_schema = EXCLUDED.db_schema;
+        """, (config["host"], config["port"], config["database"], config["db_schema"], config["db_user"], encrypted_password))
+        
+        conn.commit()
+        print("✅ Configuración guardada o actualizada.")
+    
+    except Exception as e:
+        print(f"❌ Error al guardar configuración: {e}")
+    
+    finally:
+        cur.close()
+        conn.close()
+
+def setup_bastion(db_config):
+    """Configura la base de datos y el usuario en el bastión."""
+    try:
+        conn = psycopg2.connect(port=DB_PORT)
+        conn.autocommit = True
+        cur = conn.cursor()
+
+        print("\n🔹 Creando base de datos...")
+        cur.execute(f"CREATE DATABASE {DB_NAME} OWNER postgres;")
+
+        print("🔹 Creando usuario replicator_user...")
+        cur.execute(f"CREATE USER {DB_USER} WITH ENCRYPTED PASSWORD '{DB_PASSWORD}';")
+
+        print("🔹 Otorgando permisos al usuario replicator_user...")
+        cur.execute(f"GRANT CONNECT ON DATABASE {DB_NAME} TO {DB_USER};")
+
+        conn.close()
+        conn = psycopg2.connect(port=DB_PORT, dbname=DB_NAME)
+        cur = conn.cursor()
+
+        cur.execute(f"GRANT USAGE, CREATE ON SCHEMA public TO {DB_USER};")
+        cur.execute(f"GRANT ALL ON SCHEMA public TO {DB_USER};")
+
+        cur.execute(f"SET ROLE {DB_USER};")
+        print("🔹 Creando tablas en la base de replicación...")           
+        cur.execute("""
+            CREATE TABLE IF NOT EXISTS audit_log (
+                id SERIAL PRIMARY KEY,
+                event_type CHAR(1) CHECK (event_type IN ('I', 'U', 'D')), 
+                table_name TEXT NOT NULL,
+                keys TEXT NOT NULL,  
+                key_value TEXT NOT NULL,
+                changed_at TIMESTAMP DEFAULT now(),
+                status boolean DEFAULT FALSE,
+                database varchar(256) NOT NULL
+            );
+        """)
+
+        cur.execute("CREATE INDEX idx_audit_log_partial ON audit_log (table_name, keys, changed_at) WHERE status = FALSE;")                                  
+        cur.execute("""
+            CREATE TABLE IF NOT EXISTS replication_groups (
+                table_name TEXT PRIMARY KEY,
+                group_id INT NOT NULL,
+                status INT NOT NULL DEFAULT 0 CHECK (status IN (0,1,2)),
+                database varchar(256) NOT NULL
+            );
+        """)
+        cur.execute("COMMENT ON COLUMN replication_groups.status IS '0 = Libre, 1 = En proceso, 2 = Error';")                                                                                                                 
+
+        print("🔹 Asignando permisos a replicator_user...")
+        cur.execute(f"GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO {DB_USER};")
+        cur.execute(f"ALTER DEFAULT PRIVILEGES IN SCHEMA public GRANT SELECT, INSERT, UPDATE, DELETE ON TABLES TO {DB_USER};")                                                                                                                      
+
+        conn.commit()
+        print("\n✅ Configuración completada con éxito.")
+
+    except Exception as e:
+        print(f"❌ Error en la configuración: {e}")
+    
+    finally:
+        cur.close()
+        conn.close()
+
+if __name__ == "__main__":
+    global password
+    password = input("Ingrese clave: ")
+    create_db_config_table()
+    get_db_config()
+    setup_bastion({})

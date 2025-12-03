@@ -1,0 +1,271 @@
+import random
+import threading
+import psycopg2
+import time
+from datetime import datetime, time
+from concurrent.futures import ThreadPoolExecutor
+import time
+from psycopg2 import pool
+
+# =======================
+# VARIABLES DE CONFIGURACIÓN
+# =======================
+DB_NAME = "replication_db"
+PORT = 5434
+TIEMPO_EJECUCION = 60
+PROPORCION_OPERACIONES = {"insert": 0.6, "update": 0.3, "delete": 0.1}
+MIN_REGISTROS_POR_SEGUNDO = 1
+MAX_REGISTROS_POR_SEGUNDO = 300
+TABLAS_ACTIVAS_SIMULTANEAS = 20
+MAX_CONEXIONES_SIMULTANEAS = 50  # Controlar la carga del servidor
+DEMORA_COMMIT = [0, 1, 3, 5]
+
+# =======================
+# POOL DE CONEXIONES
+# =======================
+connection_pool = pool.SimpleConnectionPool(
+    1, MAX_CONEXIONES_SIMULTANEAS,
+    port=5432, dbname="prueba2", host="10.128.0.35", 
+    user="postgres", password="astalaVista01#"
+)
+
+def get_connection():
+    try:
+        print('con')
+        return connection_pool.getconn()
+        
+    except Exception as e:
+        print(f"Error en tabla: {e}")
+
+
+def release_connection(conn):
+    connection_pool.putconn(conn)
+
+# =======================
+# FUNCIONES
+# =======================
+def obtener_tablas():
+    conn_bastion = psycopg2.connect(port=PORT, dbname=DB_NAME)
+    cursor = conn_bastion.cursor()
+    cursor.execute("SELECT table_schema, table_name FROM replication_groups_tables WHERE table_name ~ '^t[0-9]{3}$';")
+    #cursor.execute("SELECT table_schema, table_name FROM replication_groups_tables WHERE table_name ='t100'")
+    tablas = cursor.fetchall()
+    cursor.close()
+    conn_bastion.close()
+    return tablas
+
+def generar_valores_aleatorios(tipos_datos):
+    valores = []
+    for tipo_dato in tipos_datos:
+        #print(f"DEBUG: Generando valor para tipo de dato {tipo_dato}")  # Depuración
+        if "bit" in tipo_dato:
+            valores.append(random.choice(["1", "0"]))  # Para tipo `bit`, usamos True/False
+        elif "character" in tipo_dato or "varchar" in tipo_dato:
+            valores.append(f"txt_{random.randint(1, 10000)}")  # Para `character`, `varchar`
+        elif "integer" in tipo_dato:
+            valores.append(random.randint(1, 10000))  # Para tipo `integer`
+        elif "text" in tipo_dato:
+            valores.append(f"text_{random.randint(1, 10000)}")  # Para tipo `text`
+        elif "timestamp with time zone" in tipo_dato or "timestamp without time zone" in tipo_dato:
+            valores.append(datetime.now())  # Para tipo `timestamp`, generamos la hora actual
+        elif "time" in tipo_dato:
+            valores.append(datetime.now().time())  # Para tipo `time`
+        elif "date" in tipo_dato:
+            valores.append(datetime.now().date())  # Para tipo `date`
+        elif "boolean" in tipo_dato:
+            valores.append(random.choice([True, False]))  # Para tipo `boolean`
+        else:
+            print(f"DEBUG: Tipo de dato no reconocido: {tipo_dato}")  # Depuración si hay tipos no manejados
+    return valores
+
+def obtener_columnas_y_tipos(tabla,conn):
+    #conn = psycopg2.connect(port=5432, dbname="prueba2", host="10.128.0.35", user="postgres", password="astalaVista01#")
+    #conn = get_connection()
+    cursor = conn.cursor()
+    query = f"""
+        SELECT column_name, data_type 
+        FROM information_schema.columns 
+        WHERE table_schema = '{tabla[0]}' 
+        AND table_name = '{tabla[1]}';
+    """
+    cursor.execute(query)
+    columnas_y_tipos = cursor.fetchall()
+    cursor.close()
+    #conn.close()
+    #print('columnas_y_tipos',columnas_y_tipos)
+    #print(f"DEBUG: Columnas y tipos para {tabla}: {columnas_y_tipos}")  # Agregada para depurar
+    return columnas_y_tipos
+
+def obtener_columnas_clave_primaria(tabla,conn):
+    """
+    Obtiene las columnas que componen la clave primaria de una tabla.
+    """
+    #conn = psycopg2.connect(port=5432, dbname="prueba2", host="10.128.0.35", user="postgres", password="astalaVista01#")
+    #conn = get_connection()
+    cursor = conn.cursor()
+    
+    query = f"""
+        SELECT column_name
+        FROM information_schema.key_column_usage
+        WHERE table_schema = '{tabla[0]}'
+          AND table_name = '{tabla[1]}'
+          AND constraint_name like '%_pkey';
+    """
+    
+    cursor.execute(query)
+    columnas_clave_primaria = [col[0] for col in cursor.fetchall()]
+    #columnas_clave_primaria = ','.join([col[0] for col in cursor.fetchall()])
+    
+    cursor.close()
+    #conn.close()
+    
+    return columnas_clave_primaria
+
+def obtener_valores_clave_primaria(tabla, columnas_clave_primaria,conn):
+    """
+    Obtiene los valores de las columnas de la clave primaria de los últimos `limite` registros.
+    """
+    #conn = psycopg2.connect(port=5432, dbname="prueba2", host="10.128.0.35", user="postgres", password="astalaVista01#")
+    #conn = get_connection()
+    cursor = conn.cursor()
+    
+    # Construir la consulta para obtener los valores de las columnas de la clave primaria
+    columnas_str = ", ".join(columnas_clave_primaria)
+    
+    query = f"""
+        SELECT {columnas_str}
+        FROM {tabla[0]}.{tabla[1]}
+        ORDER BY RANDOM()
+        LIMIT 1;
+    """
+    print('val',query)
+    
+    cursor.execute(query)
+    valores_clave_primaria = cursor.fetchall()
+    
+    cursor.close()
+    #conn.close()
+    
+    return valores_clave_primaria
+
+def realizar_operacion(tabla):
+    #conn = psycopg2.connect(port=5432, dbname="prueba2", host="10.128.0.35", user="postgres", password="astalaVista01#")
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    transaccion_exitosa = random.choice([True, False])
+
+    try:
+        # Obtiene los tipos de las columnas de la tabla
+        columnas_y_tipos = obtener_columnas_y_tipos(tabla,conn)
+        columnas = [col[0] for col in columnas_y_tipos]  # Nombres de las columnas
+        tipos_datos = [col[1] for col in columnas_y_tipos]  # Tipos de datos de las columnas
+        
+        #print(f"DEBUG: Columnas de la tabla {tabla}: {columnas}")  # Depuración
+        #print(f"DEBUG: Tipos de datos de la tabla {tabla}: {tipos_datos}")  # Depuración
+
+        valores = generar_valores_aleatorios(tipos_datos)
+        #print(f"DEBUG: Valores generados para la tabla {tabla}: {valores}")  # Depuración
+
+        pk_col = columnas[0]
+
+        operacion = random.choices(
+            ["insert", "update", "delete"],
+            weights=[
+                PROPORCION_OPERACIONES["insert"],
+                PROPORCION_OPERACIONES["update"],
+                PROPORCION_OPERACIONES["delete"]
+            ]
+        )[0]
+
+        if operacion == "insert":
+            columnas_str = ", ".join(columnas)
+            valores_str = ", ".join(["%s"] * len(valores))
+            query = f"INSERT INTO {tabla[0]}.{tabla[1]} ({columnas_str}) VALUES ({valores_str})"
+            print(f"DEBUG: Query para INSERT: {query}")  # Depuración
+            cursor.execute(query, valores)
+
+        elif operacion == "update":
+            columna_actualizar = random.choice(columnas)
+            print('columna_actualizar',columna_actualizar)
+            print('valores',valores)
+            print('columnas_y_tipos',columnas_y_tipos)
+            #nuevo_valor = random.choice(valores)
+            numero_col = int(columna_actualizar[3:])
+            nuevo_valor = valores[numero_col-1]
+            query = f"UPDATE {tabla[0]}.{tabla[1]} SET {columna_actualizar} = %s WHERE {pk_col} = %s"
+            print(f"DEBUG: Query para UPDATE: {query}")  # Depuración
+            cursor.execute(query, (nuevo_valor, valores[0]))
+
+        elif operacion == "delete":
+            # Obtener las columnas que componen la clave primaria
+            columnas_clave_primaria = obtener_columnas_clave_primaria(tabla,conn)
+        
+            # Obtener los valores de la clave primaria de los últimos `n` registros
+            valores_clave_primaria = obtener_valores_clave_primaria(tabla, columnas_clave_primaria,conn)
+        
+            #query = f"DELETE FROM {tabla[0]}.{tabla[1]} WHERE {pk_col} = %s"
+            if valores_clave_primaria:
+                query = f"DELETE FROM {tabla[0]}.{tabla[1]} WHERE "
+                query += " AND ".join([f"{col} = %s" for col in columnas_clave_primaria])
+                
+                print(f"DEBUG: Query para DELETE: {query}")  # Depuración
+                print('valores_clave_primaria',valores_clave_primaria)
+                cursor.execute(query, valores_clave_primaria[0])
+
+        demora = random.choice(DEMORA_COMMIT)
+        time.sleep(demora)
+
+        if transaccion_exitosa:
+            conn.commit()
+        else:
+            conn.rollback()
+
+    except Exception as e:
+        conn.rollback()
+        print(f"Error en tabla {tabla}: {e}")
+    finally:
+        try:
+            cursor.close()
+        except Exception as e:
+            print(f"Error cerrando cursor: {e}")
+        finally:
+            release_connection(conn)  # Asegúrate de liberar la conexión siempre
+
+
+
+def worker(tablas, tiempo_limite):
+    inicio = time.time()
+
+    with ThreadPoolExecutor(max_workers=MAX_CONEXIONES_SIMULTANEAS) as executor:
+        while time.time() - inicio < tiempo_limite:
+            tabla = random.choice(tablas)
+            registros_a_insertar = random.randint(MIN_REGISTROS_POR_SEGUNDO, MAX_REGISTROS_POR_SEGUNDO)
+            
+            for _ in range(registros_a_insertar):
+                executor.submit(realizar_operacion, tabla)
+
+            time.sleep(1)
+            
+
+
+
+# =======================
+# EJECUCIÓN PRINCIPAL
+# =======================
+if __name__ == "__main__":
+    tablas = obtener_tablas()
+
+    grupos = [tablas[i:i + TABLAS_ACTIVAS_SIMULTANEAS] for i in range(0, len(tablas), TABLAS_ACTIVAS_SIMULTANEAS)]
+
+    threads = []
+    for grupo in grupos:
+        thread = threading.Thread(target=worker, args=(grupo, TIEMPO_EJECUCION))
+        thread.start()
+        threads.append(thread)
+
+    for thread in threads:
+        thread.join()
+
+    print("Finalizado el proceso de generación de datos aleatorios.")
+

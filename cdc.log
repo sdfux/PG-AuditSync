@@ -1,0 +1,1835 @@
+Se encontraron registros pendientes para los grupos: [16]
+Iniciando procesamiento del grupo 16
+
+Grupo 16 - Procesando registro id 139717: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 139804: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 139930: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 140183: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 140224: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 140269: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 140285: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 140383: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 140540: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 140662: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 140906: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 141155: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 141303: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 141492: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 141637: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 141817: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 141846: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 141939: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 142062: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 142219: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 142856: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 142998: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 143264: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 143269: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 143593: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 143798: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 143823: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 144320: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 144325: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 144421: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 144435: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 144629: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 144829: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 144908: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 145157: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 145604: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 145765: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 145770: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 146235: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 146306: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 146339: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 146341: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 146357: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 146427: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 146895: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 147714: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 147813: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 148031: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 148061: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 148272: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 148383: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 148462: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 148978: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 149107: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 149452: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 149468: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 149786: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 149802: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 149986: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 150025: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 150140: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 150538: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 150928: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 151051: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 151182: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 151190: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 151790: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 152141: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 152269: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 152271: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 152359: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 152365: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 152537: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 153035: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 153106: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 153140: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 153227: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 153257: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 153286: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 153375: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 153379: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 153649: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 153787: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 153879: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 153890: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 154008: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 154167: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 154182: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 154248: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 154298: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 154317: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 154383: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 154721: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155003: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155097: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155162: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 155215: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155227: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155254: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155407: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155671: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155751: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155802: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155835: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 155963: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 156666: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 156688: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 156866: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 157052: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 157253: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 157672: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 157695: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 157857: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 157859: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 158026: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 158395: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 158644: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 158646: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 159004: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 159034: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 159848: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 159907: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 159916: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 160047: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 160220: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 160333: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 160404: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 160448: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 160553: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 160767: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 160837: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 160858: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 161061: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 161170: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 161613: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 161685: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 161902: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 162223: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 162233: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 162270: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 162454: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 162521: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 162588: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 162838: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 163124: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 163159: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 163771: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 163845: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 163872: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 163908: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 163961: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 164476: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 164716: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 165405: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 165813: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 165818: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 165842: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 166192: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 166548: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 166799: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 166844: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 167142: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 167156: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 167176: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 167301: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 167363: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 167779: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 167857: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 167910: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 167925: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 167956: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 168093: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 168118: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 168194: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 168364: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 168496: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 168975: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 169075: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 169152: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 169196: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 169294: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 169440: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 169577: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 169631: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 169715: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 169731: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 169755: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 169848: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 169968: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 170144: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 170247: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 170297: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 170503: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 170624: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 170639: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 171252: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 171280: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 171359: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 171563: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 171622: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 171750: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 172127: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 172289: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 172509: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 172605: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 172611: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 172671: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 172708: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 172823: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 173042: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 173408: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 173826: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 174049: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 174116: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 174346: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 174398: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 174746: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 174792: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 174900: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 175098: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 175122: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 175192: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 175360: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 175767: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 175867: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 176290: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 176542: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 176648: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 176697: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 177006: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 177019: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 177201: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 177461: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 177559: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 177573: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 178043: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 178068: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 178145: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 178219: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 178249: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 178362: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 178408: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 178521: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 178594: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 178623: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 178672: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 178799: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 178836: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 178906: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 178973: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 179212: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 179255: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 179312: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 179374: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 179439: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 179714: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 179789: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 180071: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 180118: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 180603: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 180669: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 181038: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 181154: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 181209: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 181742: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 181961: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 182186: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 182499: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 182625: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 182663: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 182671: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 182752: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 182988: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 183372: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 183470: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 184043: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 184068: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 184267: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 184268: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 184317: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 184568: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 185235: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 185296: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 185403: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 185503: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 185586: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 186127: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 186445: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 186447: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 186455: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 186490: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 186659: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 186760: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 186800: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 186836: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 186908: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 186966: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 186991: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 187245: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 187305: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 187327: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 187985: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 188038: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 188135: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 188384: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 188901: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 188941: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 188996: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 189479: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 189487: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 189749: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 189900: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 190015: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 190323: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 190791: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 190990: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 191018: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 191211: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 191345: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 191354: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 191468: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 191544: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 191597: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 192161: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 192455: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 192584: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 192603: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 192635: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 193035: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 193088: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 193261: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 193551: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 193911: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 193960: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 194197: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 194606: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 194835: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 194853: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 195037: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 195190: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 195239: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 195309: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 195552: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 195783: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 196129: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 196272: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 196352: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 196510: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 196733: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 196815: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 197289: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 197473: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 198265: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 198496: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 198714: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 198940: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 199172: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 199280: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 199467: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 199470: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 199539: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 199552: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 199805: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 199889: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 200134: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 200872: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 201614: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 202717: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 203009: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 203192: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 203498: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 203770: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 203882: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 203965: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 204461: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 204642: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 204722: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 204912: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 204920: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 204945: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 205012: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 205382: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 205667: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 205867: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 206006: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 206118: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 206461: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 206506: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 206556: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 206589: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 206909: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 206963: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 207104: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 207171: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 207611: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 207710: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 207746: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 208368: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 208465: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+
+Grupo 16 - Procesando registro id 208483: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 208493: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 208515: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 208692: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 208932: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 209155: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 209340: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 209392: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 209486: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 209518: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 209593: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 209792: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 209837: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 209893: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 210089: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 210158: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 210682: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 210715: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 210737: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 210814: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 211091: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 211232: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 211356: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 211384: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 211789: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 211952: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212016: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212020: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212212: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212288: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212306: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212711: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212716: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212738: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212833: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 212968: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 213397: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 213434: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 213438: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 213449: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 213460: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 213591: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 213620: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 213737: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 213861: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 214220: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 214458: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+
+Grupo 16 - Procesando registro id 214467: INSERT en s1.t002
+select_query SELECT * FROM s1.t002 WHERE col003 = %s AND col008 = %s;
+---------Grupo 16 - Ejecutando INSERT en destino: 
+INSERT INTO s1.t002 (col001, col002, col003, col004, col005, col006, col007, col008, col009, col010, col011, col012) VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)
+Finalizado procesamiento del grupo 16 exitosamente.
+Esperando 5 segundos para el siguiente ciclo...
+No se encontraron registros pendientes en este ciclo.
+Esperando 5 segundos para el siguiente ciclo...
+No se encontraron registros pendientes en este ciclo.
+Esperando 5 segundos para el siguiente ciclo...
+No se encontraron registros pendientes en este ciclo.
+Esperando 5 segundos para el siguiente ciclo...
+No se encontraron registros pendientes en este ciclo.
+Esperando 5 segundos para el siguiente ciclo...

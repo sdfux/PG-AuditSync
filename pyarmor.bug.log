@@ -1,0 +1,12 @@
+[BUG]: no found input "y"
+
+## Command Line
+/var/lib/postgresql/cdcpy/venv/bin/pyarmor gen --no-runtime --outer ./y e.py
+
+## Environments
+Python 3.13.2
+Pyarmor 9.0.7 (trial), 000000, non-profits
+Platform linux.x86_64
+Native linux.x86_64
+Home /var/lib/postgresql/.pyarmor
+
